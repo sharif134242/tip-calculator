@@ -13,5 +13,11 @@ try:
         print(f"Total: ${total:.2f}")
         print(f"Per person: ${total / people:.2f}")
 
+
+        # Compare common tip percentages to help users choose.
+        print("\nTip comparison:")
+        for rate in [15, 18, 20]:
+            print(f"{rate}% tip: ${bill * rate / 100:.2f}")
+
 except ValueError:
     print("Please enter numbers only.")
